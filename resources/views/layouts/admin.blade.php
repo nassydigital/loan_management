@@ -12,11 +12,11 @@
     <div class="min-h-screen flex">
         <!-- Sidebar -->
         <aside class="w-64 bg-indigo-900 text-white fixed h-full overflow-y-auto">
-            <!-- Logo -->
-            <div class="p-6 border-b border-indigo-800">
+            <!-- Logo - Clickable to Dashboard -->
+            <a href="{{ route('dashboard') }}" class="block p-6 border-b border-indigo-800 hover:bg-indigo-800 transition">
                 <h1 class="text-2xl font-bold">LMS</h1>
                 <p class="text-xs text-indigo-300 mt-1">Loan Management System</p>
-            </div>
+            </a>
 
             <!-- Navigation -->
             <nav class="p-4 space-y-1">
@@ -134,13 +134,13 @@
             <!-- Page Content -->
             <main class="p-8">
                 @if(session('success'))
-                    <div class="mb-6 bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded">
+                    <div class="mb-6 bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative">
                         {{ session('success') }}
                     </div>
                 @endif
 
                 @if(session('error'))
-                    <div class="mb-6 bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded">
+                    <div class="mb-6 bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative">
                         {{ session('error') }}
                     </div>
                 @endif
