@@ -19,6 +19,7 @@ class User extends Authenticatable
         'phone',
         'status',
         'last_login_at',
+        'email_verified_at',
     ];
 
     protected $hidden = [

@@ -112,7 +112,7 @@
                             <button class="flex items-center space-x-3 focus:outline-none">
                                 <div class="text-right">
                                     <p class="text-sm font-medium text-gray-800">{{ Auth::user()->name }}</p>
-                                    <p class="text-xs text-gray-600">{{ Auth::user()->role->display_name ?? 'User' }}</p>
+                                    <p class="text-xs text-gray-600">{{ Auth::user()->role?->display_name ?? 'User' }}</p>
                                 </div>
                                 <div class="w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-semibold">
                                     {{ substr(Auth::user()->name, 0, 1) }}

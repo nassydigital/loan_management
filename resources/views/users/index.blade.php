@@ -48,11 +48,11 @@
                 </td>
                 <td class="px-6 py-4 whitespace-nowrap">
                     <span class="px-2 py-1 text-xs font-semibold rounded-full bg-indigo-100 text-indigo-800">
-                        {{ $user->role->display_name ?? 'No Role' }}
+                        {{ $user->role?->display_name ?? 'No Role' }}
                     </span>
                 </td>
                 <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
-                    {{ $user->branch->name ?? 'No Branch' }}
+                    {{ $user->branch?->name ?? 'No Branch' }}
                 </td>
                 <td class="px-6 py-4 whitespace-nowrap">
                     @if($user->status === 'active')
